@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daniel Joseph · Career Platform</title>
+<meta name="description" content="Daniel Joseph: industrial and product designer, creative technologist and engineer based in Fukui, Japan. Prototype case study, visual CV, creative work and writing.">
+<meta property="og:title" content="Daniel Joseph · Career Platform">
+<meta property="og:description" content="Industrial & product design, optical measurement, IoT, sound and film.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://danieljoseph.uk/">
+<meta property="og:image" content="https://danieljoseph.uk/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2148df">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>try{var t=localStorage.getItem("dj-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="home" class="page-home">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar" id="topbar"></header>
+
+<main id="top">
+  <!-- The 3D stage: lego.js draws the baseplate into the canvas; landing.js writes the text. -->
+  <section class="stage" id="stage" aria-label="Introduction">
+    <canvas class="stage-canvas" id="lego" role="img" aria-label="Interactive 3D baseplate with brick builds that link to each part of the platform"></canvas>
+    <div class="stage-fallback" id="stage-fallback" aria-hidden="true"></div>
+    <div class="stage-scrim"></div>
+    <div class="stage-labels" id="stage-labels"></div>
+    <div class="wrap stage-wrap"><div class="stage-copy" id="stage-copy"></div></div>
+    <div class="stage-tools"><span class="hint" id="stage-hint"></span><button type="button" id="lego-reset">Rebuild</button></div>
+    <a class="scroll-cue" href="#main">Scroll</a>
+  </section>
+
+  <div id="main">
+    <section class="section" id="map"><div class="wrap" id="map-body"></div></section>
+    <section class="section" id="numbers"><div class="wrap" id="numbers-body"></div></section>
+    <section class="section" id="now"><div class="wrap" id="now-body"></div></section>
+    <section class="section" id="contact"><div class="wrap" id="contact-body"></div></section>
+  </div>
+</main>
+
+<footer class="footer" id="footer"></footer>
+
+<noscript><div class="wrap"><p>This site needs JavaScript to show its content. Contact: danieljoseph2588@gmail.com</p></div></noscript>
+
+<script src="content/site.js"></script>
+<script src="content/posts.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/landing.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js" crossorigin="anonymous"></script>
+<script src="assets/js/lego.js"></script>
+</body>
+</html>
